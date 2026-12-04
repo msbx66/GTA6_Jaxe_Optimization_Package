@@ -1,9 +1,7 @@
 # GTA6_Jaxe_Optimization_Package
 
-================================================================================
   GTA VI (Xbox Series v1.0.2.1) - JAXE v2026.12.04.3 OPTIMIZATION PACKAGE
   Prepared by: https://www.youtube.com/@msbx66  |  Discord: musab66_yt
-================================================================================
 
 LICENSE AND CONTACT:
   This optimization package has been prepared by the
@@ -20,9 +18,9 @@ NOTE: This package DOES NOT CONTAIN copyrighted game files
 (game_scarlett_master.exe, .rpf, etc.). You only need to select your own
 game folder on the first launch.
 
---------------------------------------------------------------------------------
+
 1. PACKAGE CONTENTS
---------------------------------------------------------------------------------
+
 - Jaxe\
     * Jaxe v2026.12.04.3 (NVIDIA build: diagnostics, dlss, mimalloc)
     * Microsoft D3D12 Agility SDK 1.614.1 (D3D12Core.dll - SHA-256 verified)
